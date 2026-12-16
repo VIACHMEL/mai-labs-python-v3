@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: mai-labs-python-v3
+    runtime: static
+    buildCommand: npx --yes pnpm@11.25.0 install --frozen-lockfile && npx --yes pnpm@11.25.0 build
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: 24.14.0
